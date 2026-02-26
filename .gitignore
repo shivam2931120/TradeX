@@ -1,0 +1,25 @@
+# Environment variables — kabhi bhi push mat karo!
+.env
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Log files — local hain, push karne ki zaroorat nahi
+logs/*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/

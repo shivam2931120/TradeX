@@ -1,0 +1,12 @@
+# Binance Futures Testnet Trading Bot - Python Dependencies
+
+# Binance API client — order placement ke liye
+python-binance>=1.0.19
+
+# Environment variables .env file se padhne ke liye
+python-dotenv>=1.0.0
+
+# argparse Python standard library mein hai — alag install ki zaroorat nahi
+# Mention: argparse (built-in, Python 3.2+)
+
+# Desktop GUI: tkinter (built-in, Python stdlib — no install needed)
